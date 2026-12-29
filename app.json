@@ -9,7 +9,7 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
-      "useCocoaPods": false
+      // "useCocoaPods": false
     },
     "android": {
       "adaptiveIcon": {
