@@ -8,8 +8,7 @@
     "scheme": "grocify",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon",
-      // "useCocoaPods": false
+      "icon": "./assets/expo.icon"
     },
     "android": {
       "adaptiveIcon": {
@@ -18,14 +17,21 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.example.myapp"
     },
     "web": {
       "output": "server",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/favicon.png",
+      "bundler": "metro"
     },
     "plugins": [
+      // ["@clerk/expo", { "appleSignIn": false }],
+      // ["@clerk/expo-native-components", { "keychainService": "com.example.myapp" }]
+      "@clerk/expo",
       "expo-router",
+      "expo-secure-store",
+      "@clerk/expo-native-components",
       [
         "expo-splash-screen",
         {
@@ -33,7 +39,8 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      "@clerk/expo-native-components"
     ],
     "experiments": {
       "typedRoutes": true,
